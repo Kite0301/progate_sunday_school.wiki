@@ -57,4 +57,8 @@ $ git push origin master
 ## 3. ページをカスタマイズする
 - リポジトリ名を「アカウント名.github.io」とすると、URLは `アカウント名.github.io` だけになります。
 
+参考リンク集
 [https://paper.dropbox.com/doc/sundayschool-9U9Ds9Vd4BjHiMI01bUPK](https://paper.dropbox.com/doc/sundayschool-9U9Ds9Vd4BjHiMI01bUPK)
+
+要素の検証ブログ
+[http://prog-8.com/blogs/inspect-element](http://prog-8.com/blogs/inspect-element)
